@@ -15,5 +15,20 @@
 
 (Thanks to [@s5unty](https://github.com/s5unty))
 
+## Use vim modeline in notes to auto-set filetype
+
+I personally store a lot of my notes in
+[Votl/VimOutliner](https://github.com/insanum/votl) format. Specific to Vim, I
+put a modeline at the end of these notes (note that Emacs also supports
+modelines):
+
+```
+; vim:ft=votl
+```
+
+Now when I edit this note Vim will automatically load the votl plugin. Lots of
+possibilities here...
+
+(Thanks to [@insanum](https://github.com/insanum))
 
 [1]: https://github.com/axiros/terminal_markdown_viewer
