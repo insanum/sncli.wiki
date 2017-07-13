@@ -13,7 +13,7 @@
     cfg_pager = /usr/local/sbin/mdless
     ```
 
-(Thanks to @s5unty)
+(Thanks to [@s5unty](https://github.com/s5unty))
 
 
 [1]: https://github.com/axiros/terminal_markdown_viewer
