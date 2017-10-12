@@ -31,4 +31,11 @@ possibilities here...
 
 (Thanks to [@insanum](https://github.com/insanum))
 
+## Open links quickly
+
+- install urlview or [urlscan](https://github.com/firecat53/urlscan)
+- pipe the note to urlview/urlscan: `|urlview`
+- select and open a link!
+
+
 [1]: https://github.com/axiros/terminal_markdown_viewer
