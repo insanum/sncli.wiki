@@ -63,4 +63,4 @@ Then you can interact with sncli as though Docker wasn't there (aside from the i
 
 Run a g-style search for `tag:trash` to view all trashed notes.
 
-Currently there isn't a method to empty the trash or permanently delete notes; see tracking issue #111 
+Currently there isn't a method to empty the trash or permanently delete notes; see tracking issue [insanum/sncli#111](https://github.com/insanum/sncli/issues/111)
