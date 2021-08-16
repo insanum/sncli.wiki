@@ -58,3 +58,9 @@ Then you can interact with sncli as though Docker wasn't there (aside from the i
 `echo "hello world" | sncli create -`
 
 [1]: https://github.com/axiros/terminal_markdown_viewer
+
+## View trash
+
+Run a g-style search for `tag:trash` to view all trashed notes.
+
+Currently there isn't a method to empty the trash or permanently delete notes; see tracking issue #111 
