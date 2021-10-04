@@ -15,6 +15,8 @@
 
 (Thanks to [@s5unty](https://github.com/s5unty))
 
+Alternatively, you might also consider using [bat](https://github.com/sharkdp/bat).
+
 ## Use vim modeline in notes to auto-set filetype
 
 I personally store a lot of my notes in
