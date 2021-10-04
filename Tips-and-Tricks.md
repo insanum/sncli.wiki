@@ -60,6 +60,7 @@ Then you can interact with `sncli` as though Docker wasn't there (aside from the
 `echo "hello world" | sncli create -`
 
 Also, you can skip completely the `.snclirc` file under Docker by passing `SN_USERNAME` and `SN_PASSWORD` environment variables (`-e` switch). Use `sncli --config=/dev/null` command line option to suppress the error message.
+
 You might also want to pass the `TERM`, `LINES`, `COLUMNS`, `LANG`, `TZ` environment variables from your host environment to the container depending on your system.
 
 [1]: https://github.com/axiros/terminal_markdown_viewer
